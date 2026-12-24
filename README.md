@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:0078D4&height=200&section=header&text=G%C3%B6khan%20G%C3%BC%C3%A7l%C3%BC&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Computer%20Engineer%20%C2%B7%20Full%20Stack%20Developer&descSize=18&descAlignY=58" alt="Gökhan Güçlü" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512BD4,100:0078D4&height=200&section=header&text=G%C3%B6khan%20G%C3%BC%C3%A7l%C3%BC&fontSize=52&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=AI%20Engineer%20%C2%B7%20Software%20Developer&descSize=18&descAlignY=58" alt="Gökhan Güçlü — AI Engineer · Software Developer" width="100%" />
 
 <a href="https://github.com/GokhanGuclu">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=0078D4&center=true&vCenter=true&width=640&lines=Native+Windows+apps+shipped+to+the+Microsoft+Store;Modular+monoliths+%26+microservices+that+scale;.NET+%C2%B7+NestJS+%C2%B7+FastAPI+%C2%B7+Next.js;Machine+learning+%26+LLM-powered+tools;Fast%2C+clean+and+well-tested+code" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=0078D4&center=true&vCenter=true&width=640&lines=RAG+pipelines%2C+vector+search+%26+AI+agents;Machine+learning%2C+from+features+to+production;Backends+with+.NET+%C2%B7+NestJS+%C2%B7+FastAPI;Native+Windows+apps+on+the+Microsoft+Store" alt="RAG pipelines, vector search and AI agents; machine learning; backends; native Windows apps" />
 </a>
 
 </div>
@@ -12,145 +12,135 @@
 
 ## 🚀 About Me
 
-- 🎓 **Computer Engineer** and **Full Stack Developer** based in İstanbul
-- 🛍️ I ship native Windows apps to the **Microsoft Store** — [OmniFiles](https://apps.microsoft.com/detail/9NWFH3FLSHPT) and [SoundPilot](https://apps.microsoft.com/detail/9N0LNT66JHZW)
-- 🏗️ I design backends as **modular monoliths and microservices** — clean module boundaries, message queues, transactional outbox, and auth done right (Argon2, JWT rotation)
-- 🤖 I bring **ML and AI into real products**, from classic models (XGBoost, Random Forest) to local translation pipelines and LLM APIs
-- ⚡ I care about **performance and quality**: virtualized UIs, Native AOT, and code backed by unit, integration and e2e tests
-- 👯 Always open to collaborating on interesting projects
+- 🎓 **Computer engineer** based in İstanbul, working across **AI and software development**
+- 🤖 I build LLM features that run in production at **Ailways**: RAG, semantic search with pgvector, AI agents and MCP integrations
+- 📈 I train and evaluate **machine learning models** with Python, scikit-learn and XGBoost, then turn them into working applications
+- 🏗️ I design backends as **modular monoliths** with clean module boundaries, transactional outbox and solid auth (Argon2, JWT rotation)
+- 🛍️ I ship native Windows apps to the **Microsoft Store**: [OmniFiles](https://apps.microsoft.com/detail/9NWFH3FLSHPT) and [SoundPilot](https://apps.microsoft.com/detail/9N0LNT66JHZW)
+
+## 💼 Experience
+
+### Software Developer · [Ailways](https://ailways.com)
+*Jun 2026 – Present* &nbsp;·&nbsp; AI shopping assistant SaaS
+
+- Develop the **RAG** workflows behind the assistant's answers, using n8n and AI agents
+- Built **semantic product search** with OpenAI embeddings, pgvector and tenant-isolated SQL functions
+- Extended the platform's **MCP server** with new tools and OAuth, and prepared the submission for its ChatGPT app, now live
+- Integrated the AI chat widget with e-commerce platforms, and published the apps on the **Shopify App Store** and **ikas App Store**
+
+`TypeScript` `Next.js` `Supabase` `PostgreSQL` `pgvector` `n8n` `OpenAI` `Gemini`
+
+### Software Engineering Intern · Softroyal
+*Jul 2024 – Aug 2024*
+
+- Developed **Vue.js** interfaces backed by RESTful APIs
+
+## 🎓 Education
+
+**Amasya University** · BSc in Computer Engineering · *2022 – 2026*
 
 ## 💻 Tech Stack
 
+### AI & Machine Learning
+![AI](https://skillicons.dev/icons?i=py,pytorch,sklearn,opencv)
+
+![RAG](https://img.shields.io/badge/-RAG-0078D4?style=flat-square)
+![AI Agents](https://img.shields.io/badge/-AI_Agents-512BD4?style=flat-square)
+![MCP](https://img.shields.io/badge/-MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![pgvector](https://img.shields.io/badge/-pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/-ChromaDB-FF6446?style=flat-square)
+![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/-OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
+![Claude API](https://img.shields.io/badge/-Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini API](https://img.shields.io/badge/-Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![XGBoost](https://img.shields.io/badge/-XGBoost-189FDD?style=flat-square)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
 ### Languages
-![Languages](https://skillicons.dev/icons?i=cs,ts,js,py,java,cpp,c)
+![Languages](https://skillicons.dev/icons?i=py,cs,ts,js,java,cpp)
+
+### Backend & Data
+![Backend](https://skillicons.dev/icons?i=dotnet,nestjs,nodejs,fastapi,postgres,supabase,redis,mysql,prisma,rabbitmq,elasticsearch)
 
 ### Frontend & Mobile
-![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,threejs,html,css)
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,vite,threejs)
 
 ![React Native](https://img.shields.io/badge/-React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Expo](https://img.shields.io/badge/-Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/-Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
 
 ### Desktop & Game
-![Desktop](https://skillicons.dev/icons?i=dotnet,windows,electron,unity)
+![Desktop](https://skillicons.dev/icons?i=windows,electron,unity)
 
-![WinUI 3](https://img.shields.io/badge/-WinUI_3-0063B1?style=flat-square&logo=windows&logoColor=white)
+![WinUI 3](https://img.shields.io/badge/-WinUI_3-0063B1?style=flat-square)
 ![Native AOT](https://img.shields.io/badge/-Native_AOT-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Windows Forms](https://img.shields.io/badge/-Windows_Forms-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Win32 API](https://img.shields.io/badge/-Win32_API-0078D4?style=flat-square&logo=windows&logoColor=white)
+![Win32 API](https://img.shields.io/badge/-Win32_API-0078D4?style=flat-square)
 
-### Backend
-![Backend](https://skillicons.dev/icons?i=nestjs,nodejs,express,fastapi,flask)
-
-![ASP.NET Core](https://img.shields.io/badge/-ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![EF Core](https://img.shields.io/badge/-EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
-![WebSocket](https://img.shields.io/badge/-WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![JWT](https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-### Data & Messaging
-![Data](https://skillicons.dev/icons?i=postgres,mysql,redis,supabase,prisma,rabbitmq,elasticsearch)
-
-![MSSQL](https://img.shields.io/badge/-MSSQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![PostGIS](https://img.shields.io/badge/-PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
-![MinIO](https://img.shields.io/badge/-MinIO_/_S3-C72E49?style=flat-square&logo=minio&logoColor=white)
-
-### AI & Machine Learning
-![AI](https://skillicons.dev/icons?i=pytorch,sklearn)
-
-![Hugging Face](https://img.shields.io/badge/-Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![XGBoost](https://img.shields.io/badge/-XGBoost-189FDD?style=flat-square&logo=xgboost&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Tesseract OCR](https://img.shields.io/badge/-Tesseract_OCR-3C78D8?style=flat-square&logo=google&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/-OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini API](https://img.shields.io/badge/-Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![MCP](https://img.shields.io/badge/-MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-
-### Cloud, DevOps & Automation
-![DevOps](https://skillicons.dev/icons?i=aws,docker,githubactions,nginx)
-
-![Coolify](https://img.shields.io/badge/-Coolify-6B16ED?style=flat-square&logo=coolify&logoColor=white)
-![n8n](https://img.shields.io/badge/-n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-
-### Testing & Tools
-![Tools](https://skillicons.dev/icons?i=jest,vitest,git,visualstudio,vscode,postman)
+### DevOps & Testing
+![DevOps](https://skillicons.dev/icons?i=aws,docker,githubactions,nginx,git,jest,vitest)
 
 ![xUnit](https://img.shields.io/badge/-xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Testcontainers](https://img.shields.io/badge/-Testcontainers-291A3F?style=flat-square&logo=testcontainers&logoColor=white)
-![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Puppeteer](https://img.shields.io/badge/-Puppeteer-40B5A4?style=flat-square&logo=puppeteer&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/-Testcontainers-291A3F?style=flat-square)
+![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square)
 
 ## 🏆 Featured Projects
 
-### ⚡ OmniFiles &nbsp;·&nbsp; `Live on Microsoft Store`
+### 🤖 AI & Machine Learning
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Get_it-0078D4?style=flat-square&logo=microsoftstore&logoColor=white)](https://apps.microsoft.com/detail/9NWFH3FLSHPT)
+#### 🩺 Health Information Assistant (RAG)
 
-File Explorer, rebuilt for speed. A native Windows file manager that looks and feels like the Explorer you already know, but opens folders with 100,000+ files in milliseconds and never freezes the UI — even when a network drive stops responding. Turkish & English, 100% offline, no telemetry.
+A RAG chatbot that answers questions from uploaded documents. Files are embedded with Ollama and stored in a Supabase vector store; an AI agent with conversation memory and a SQL database tool then answers using Gemini, Groq or a local LLM. Webhooks connect it to a web chat interface.
+
+`n8n` `Supabase Vector Store` `PostgreSQL` `Ollama` `Gemini` `Groq`
+
+#### 🎮 [PS5 Altyazı Çevirici](https://github.com/GokhanGuclu/ps5-altyazi-cevirici)
+
+Translates English in-game subtitles into Turkish in real time, entirely on your own PC. It reads subtitles from the game feed, translates them on the GPU and overlays the result on the stream through OBS. It also detects speaker names by color and leaves them untranslated.
+
+`Python` `OpenCV` `Tesseract OCR` `NLLB-200` `PyTorch (CUDA)` `OBS`
+
+#### 📬 MailMind &nbsp;·&nbsp; [Model](https://github.com/GokhanGuclu/mailmind-model) &nbsp;·&nbsp; [Backend](https://github.com/GokhanGuclu/MailMind)
+
+- **Model:** classifies Turkish emails into 10 categories with **90% accuracy** on a 2,044-email test set. Combines word and character n-gram TF-IDF with numeric features, and compares Logistic Regression, Linear SVM, Naive Bayes and XGBoost by macro F1.
+- **Backend:** a modular monolith for multi-provider mailbox management, with a full IAM module (Argon2, JWT rotation, database-backed sessions), a worker-driven sync pipeline and e2e tests.
+
+`Python` `scikit-learn` `XGBoost` `NestJS` `TypeScript` `PostgreSQL` `Prisma` `Docker`
+
+#### 🔍 [SyntaxSherlock](https://github.com/GokhanGuclu/SyntaxSherlock-RuntimeError)
+
+Predicts Python runtime errors (ZeroDivisionError, IndexError, …) before the code runs. A Random Forest model gives each line a 0–1 risk score, combined with static analysis for definite errors. Built together with a friend.
+
+`Python` `scikit-learn` `FastAPI` `React` `TypeScript`
+
+### 🛠️ Software
+
+#### ⚡ OmniFiles
+
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Get_it-0078D4?style=flat-square)](https://apps.microsoft.com/detail/9NWFH3FLSHPT)
+
+A native Windows file manager that looks and feels like File Explorer, but opens folders with 100,000+ files in milliseconds and never freezes the UI, even when a network drive stops responding. 100% offline, no telemetry.
 
 | First rows visible | Full listing | Sort 100k items | Warm startup |
 |:---:|:---:|:---:|:---:|
 | **~23 ms** | **~72 ms** | **~95 ms** | **~260 ms** |
 
-**Technologies:**
-- Framework: .NET 10, C#, WinUI 3, Native AOT
-- System: Win32 API (`FindFirstFileExW`), virtualized UI, parallel merge-sort
+`C#` `.NET 10` `WinUI 3` `Native AOT` `Win32 API`
 
-### 🎛️ [SoundDeck](https://github.com/GokhanGuclu/SoundDeck) &nbsp;·&nbsp; `Live on Microsoft Store`
+#### 🎛️ [SoundDeck](https://github.com/GokhanGuclu/SoundDeck)
 
-[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Download-0078D4?style=flat-square&logo=microsoftstore&logoColor=white)](https://apps.microsoft.com/detail/9N0LNT66JHZW)
-[![Source](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/GokhanGuclu/SoundDeck)
-[![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](https://github.com/GokhanGuclu/SoundDeck/blob/main/LICENSE.txt)
+[![Microsoft Store](https://img.shields.io/badge/Microsoft_Store-Get_it-0078D4?style=flat-square)](https://apps.microsoft.com/detail/9N0LNT66JHZW)
 
-An audio control center for Windows. Switch between your headset and speakers, toggle between two microphones and control volume — all with global hotkeys, straight from the system tray. Runs quietly in the background with no ads, no telemetry and no account required.
+An open-source audio control center for Windows. Switch headsets, speakers and microphones or change the volume with global hotkeys, straight from the system tray. On the Microsoft Store as **SoundPilot**.
 
-> Published on the Microsoft Store under the name **SoundPilot**.
+`C#` `.NET 10` `Windows Forms` `Win32 API` `CoreAudio`
 
-**Technologies:**
-- Framework: .NET 10, C# 14, Windows Forms
-- System: Win32 API (global hotkeys), AudioSwitcher CoreAudio
-- Packaging: Velopack (auto-updates), Inno Setup, PowerShell
+#### 🍽️ Project Saffron &nbsp;·&nbsp; `In active development`
 
-### 🍽️ Project Saffron &nbsp;·&nbsp; `In active development`
+A restaurant review platform where every review passes an AI pre-screen and a human moderator before it goes public. Food photos are checked with EXIF location and duplicate detection, and venue owners can never pay to change their ratings.
 
-*Real reviews. Verified photos. Zero paid influence.* A restaurant review platform where every review is moderated before it goes public: an AI pre-screen and a human moderator check each one, food photos are verified with EXIF location and duplicate detection, and venue owners can never pay to change their ratings. Trusted reviewers earn **Gourmet** status, and every moderation decision lands in an append-only audit log.
-
-**Technologies:**
-- Backend: .NET 10, C# 14, ASP.NET Core, EF Core, FluentValidation
-- Architecture: Modular monolith + Onion layers, schema-per-module, transactional outbox / inbox
-- Data & Storage: PostgreSQL 17 + PostGIS, S3-compatible object storage (SeaweedFS)
-- Security: Argon2id, JWT, KVKK-aware data handling
-- Testing: xUnit, Testcontainers, NetArchTest architecture rules
-
-### 🎮 [PS5 Altyazı Çevirici](https://github.com/GokhanGuclu/ps5-altyazi-cevirici)
-
-Translates English in-game subtitles into Turkish in real time, running entirely on your own PC. It reads the subtitle from the game feed, translates it on the GPU and overlays the translation on the stream through OBS — no internet connection, account or paid translation service needed. It even detects speaker names by color and keeps them untranslated.
-
-**Technologies:**
-- Language: Python
-- OCR & Translation: Tesseract OCR, Meta NLLB-200, PyTorch (CUDA)
-- Integration: OBS Virtual Camera, OBS browser source
-
-### 📬 [MailMind](https://github.com/GokhanGuclu/MailMind)
-
-Backend platform for multi-provider mailbox management and account-level authentication. A modular monolith with a full IAM module (Argon2 password hashing, JWT access/refresh tokens with rotation, database-backed sessions) and a worker-driven mailbox sync pipeline, covered by e2e tests.
-
-**Technologies:**
-- Backend: NestJS, TypeScript
-- Database: PostgreSQL, Prisma
-- Infrastructure: Docker, background workers
-
-### 🔍 [SyntaxSherlock](https://github.com/GokhanGuclu/SyntaxSherlock-RuntimeError)
-
-Predicts Python runtime errors (ZeroDivisionError, IndexError, …) before the code ever runs. Each line gets a 0–1 risk score from a Random Forest model with 90%+ accuracy, combined with static analysis for definite errors. Built together with a friend.
-
-**Technologies:**
-- Frontend: React 19, TypeScript
-- Backend: Python, FastAPI, REST API
-- Machine Learning: Scikit-learn (Random Forest)
+`C#` `ASP.NET Core` `EF Core` `PostgreSQL + PostGIS` `Modular monolith` `Testcontainers`
 
 ### 📁 More Projects
 
@@ -158,7 +148,6 @@ Predicts Python runtime errors (ZeroDivisionError, IndexError, …) before the c
 |---|---|---|
 | [ChatApp](https://github.com/GokhanGuclu/chatapp) | Real-time messaging app, usable as an Electron desktop app or on the web | React, Electron, Flask, WebSocket, MSSQL |
 | [SanalMarket](https://github.com/GokhanGuclu/sanalmarket) | E-commerce platform where users can shop, list and manage products | Node.js, Express.js, MySQL |
-| [MailMind-Model](https://github.com/GokhanGuclu/mailmind-model) | ML-based email categorization with 84–92% category-wise accuracy | Python, Scikit-learn, XGBoost, Gemini API |
 
 ## 📊 GitHub Stats
 
