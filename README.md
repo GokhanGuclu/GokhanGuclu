@@ -103,8 +103,8 @@ Translates English in-game subtitles into Turkish in real time, entirely on your
 
 #### 📬 MailMind &nbsp;·&nbsp; [Model](https://github.com/GokhanGuclu/mailmind-model) &nbsp;·&nbsp; [Backend](https://github.com/GokhanGuclu/MailMind)
 
-- **Model:** classifies Turkish emails into 10 categories with **90% accuracy** on a 2,044-email test set. Combines word and character n-gram TF-IDF with numeric features, and compares Logistic Regression, Linear SVM, Naive Bayes and XGBoost by macro F1.
-- **Backend:** a modular monolith for multi-provider mailbox management, with a full IAM module (Argon2, JWT rotation, database-backed sessions), a worker-driven sync pipeline and e2e tests.
+- **Model:** classifies Turkish emails into 6 categories with **90% accuracy** on a 2,044-email test set. Combines word and character n-gram TF-IDF with numeric features, and compares Logistic Regression, Linear SVM, Naive Bayes and XGBoost by macro F1.
+- **Backend:** a modular monolith for multi-provider mailbox management, with a full IAM module (Argon2, JWT rotation, database-backed sessions), a worker-driven sync pipeline and LLM-based extraction of tasks, events and reminders.
 
 `Python` `scikit-learn` `XGBoost` `NestJS` `TypeScript` `PostgreSQL` `Prisma` `Docker`
 
